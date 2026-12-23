@@ -1,0 +1,30 @@
+{
+  "kind": "cash-with-overlap",
+  "entity": "Birch Tile Workshop (fictional)",
+  "currency": "USD",
+  "unit": "whole currency units",
+  "as_of": "2033-08-11",
+  "opening_total": 93000,
+  "restrictions": [
+    {
+      "id": "reserve",
+      "amount": 36000,
+      "source": "E2 register, reserve line"
+    },
+    {
+      "id": "custody",
+      "amount": 27000,
+      "source": "E2 register, custodial line"
+    }
+  ],
+  "floor": 9000,
+  "source": "E1 row 1 and E3 floor line",
+  "events": [
+    {
+      "date": "2033-08-12",
+      "amount": -38000,
+      "basis": "scheduled",
+      "source": "E3 proposed debit, scenario line"
+    }
+  ]
+}

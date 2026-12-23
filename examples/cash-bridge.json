@@ -1,0 +1,25 @@
+{
+  "kind": "cash",
+  "entity": "Loom Yard Instruments (fictional)",
+  "currency": "USD",
+  "unit": "whole currency units",
+  "as_of": "2031-05-31",
+  "opening_total": 73000,
+  "unavailable": 21000,
+  "floor": 12000,
+  "source": "E1 rows 1-2; E4 floor paragraph",
+  "events": [
+    {
+      "date": "2031-06-03",
+      "amount": -46000,
+      "basis": "scheduled",
+      "source": "E2 line 1"
+    },
+    {
+      "date": "2031-06-21",
+      "amount": 38000,
+      "basis": "forecast",
+      "source": "E3 line 2"
+    }
+  ]
+}

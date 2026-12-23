@@ -1,0 +1,27 @@
+# Public sources and scope
+
+Reviewed 11 December 2026. These are public reference pages, not client records. Each row distinguishes the source's subject from the founder workpaper derived from it. The bridge definitions, red-team questions and acceptance criteria are editorial choices. No claim of compliance or professional validation follows from reading these sources.
+
+| Source and date or version | What it supports | Use and limit in this method |
+| --- | --- | --- |
+| [IFRS Foundation, IFRS 15 Revenue from Contracts with Customers](https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/), issued May 2014, effective 2018 | Recognition concerns transfer of promised goods or services under a contract. | Separate signature, invoice, performance, ledger and cash. The public overview cannot resolve a specific contract, timing, principal/agent status or local accounting basis. |
+| [IFRS Foundation, IAS 7 Statement of Cash Flows](https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/), standard adopted 2001; current overview | Changes in cash, activity classifications and reconciliation to the financial position. | Reconcile cash components and financing separately. The daily floor and event-by-event bridge are operating decisions. Restricted balances require instrument-specific review. |
+| [WIPO, IP Assignment and Licensing](https://www.wipo.int/en/web/business/assignment-licensing), undated web guidance | Assignment transfers ownership; licensing can authorize use while ownership is retained. | Build an asset-to-contributor and rights schedule. Local law and signed instruments determine the actual position. |
+| [FDA, Are There “FDA Registered” or “FDA Certified” Medical Devices?](https://www.fda.gov/medical-devices/consumers-medical-devices/are-there-fda-registered-or-fda-certified-medical-devices-how-do-i-know-what-fda-approved), consumer guidance, web edition reviewed above | US establishment registration/device listing alone does not establish product approval, clearance or authorization. | Match exact product, intended use, status and territory. No classification, market permission or conclusion on another jurisdiction follows from this example. |
+| [NIST, The NIST Cybersecurity Framework (CSF) 2.0](https://www.nist.gov/publications/nist-cybersecurity-framework-csf-20), 26 February 2024 | Outcome-based framework for governing and managing cybersecurity risk. | Ask for scope, control owner and observed recovery evidence. A framework reference supplies neither a security audit nor certification. |
+| [W3C, Web Content Accessibility Guidelines 2.2](https://www.w3.org/TR/2024/REC-WCAG22-20241212/), 12 December 2024 Recommendation, §§1.1.1, 1.4.3, 1.4.10 | Text alternatives, contrast and reflow criteria. | Inspect alternate text, contrast and mobile overflow. Four local screenshots cannot establish full WCAG conformance. |
+
+## Additional sources for changing decisions
+
+| Public source, version and scope | Application here | Limit |
+| --- | --- | --- |
+| [IFRS Foundation, IAS 10 Events after the Reporting Period](https://www.ifrs.org/issued-standards/list-of-standards/ias-10-events-after-the-reporting-period/), standard revised 2003, official overview reviewed 11 December 2026 | The distinction between later evidence about an existing condition and a genuinely later event informs the two-cutoff interview. | The meeting workpaper is an editorial application. Only a qualified reviewer can determine accounting adjustments or required disclosure for a particular entity. |
+| [US SEC, Release 33-10751, 30 January 2020](https://www.govinfo.gov/content/pkg/FR-2020-02-25/html/2020-02296.htm), Commission guidance on KPIs in MD&A | Preserve a metric's definition, basis and material methodology changes. Show the effect on prior figures when comparable inputs support it. | A US registrant disclosure context. Applying a similar discipline to founder rehearsal does not impose that filing regime or establish compliance. |
+| [US Census Bureau, MOPS-HP methodology, Disclosure Avoidance](https://www.census.gov/programs-surveys/mops-hp/technical-documentation/methodology.html), web edition reviewed 11 December 2026 | A suppressed item can be recovered from totals and other published cells. Check what the actual audience already has. | The commercial example is independent. No statistical disclosure certification or universal safe group size is implied. |
+
+## Editorial precedents read
+
+- [Eqwitty Open Diligence Standard, pinned reference](https://github.com/jagdeepisb/eqwitty-evaluate-a-business/tree/2cad2ecb0255395776613638009bc22f689953f2). Read the README, evidence rules, evaluation prompt and asset/font notes. Adapted the distinction between an originating source and multiple copies, and the exact-revision invocation. The founder preparation path takes no dependency on the investor evaluation engine.
+- [Create a Pitch Deck, pinned reference](https://github.com/jagdeepisb/eqwitty-create-pitch-deck/tree/c5bb6b59744608540c65f203747d0d97ea378f90). Read the README, standalone prompt and visual-system chapter. Used the pattern of giving a founder a usable artifact, bounding what was inspected and checking the rendered result. No deck or renderer is required here.
+
+All company and customer illustrations in this candidate are fictional. No reference above validates any example company, actual transaction or executed legal document.
