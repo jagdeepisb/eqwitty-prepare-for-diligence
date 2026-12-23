@@ -39,3 +39,12 @@ class ReleaseSelection(unittest.TestCase):
         master = (ROOT / "prompts/master.md").read_text(encoding="utf-8")
         fields = re.findall(r"<textarea[^>]*>(.*?)</textarea>", reader, re.S)
         self.assertTrue(any(html.unescape(field).strip() == master.strip() for field in fields))
+
+    def test_delivery_scope(self):
+        for path in ['prompts/master.md', 'prompts/website.md', 'methodology.md', 'templates/decision-record.md']:
+            with self.subTest(path=path):
+                text = (ROOT / path).read_text(encoding="utf-8")
+                self.assertIn("print every tab directly", text)
+                self.assertIn("row identifier", text)
+                self.assertIn("repeated keys", text)
+                self.assertIn("print the saved fix", text)

@@ -1,7 +1,7 @@
 {
   "repository": "eqwitty-prepare-for-diligence",
-  "website_sha256": "e793359dcde56904fd9999fcdf4e5e819e2cccbb0e86bac4300f9f0dfabbee5a",
-  "master_sha256": "236487385065e977a82edb60311906224f11630d4fdfb5eada3de1ef504c8853",
+  "website_sha256": "1612d2865e3a5188649b556d17c815045b51b7058325af2bc74b92eb0011f010",
+  "master_sha256": "c97ef44d463e6b4d884f9aa817b42552e6889391ef571f60d3d4778c2fc0ba7e",
   "required": [
     "AGENTS.md",
     "README.md",
@@ -17,10 +17,10 @@
   "files_sha256": {
     "AGENTS.md": "f63ed021b006311786104be76adf8b2a60e489ce08879bd6540b35dc7075a0db",
     "README.md": "eb7027dbdfa531b8663403b0fae96bc14e084f8572b45758c14982079b4de7ac",
-    "prompts/website.md": "e793359dcde56904fd9999fcdf4e5e819e2cccbb0e86bac4300f9f0dfabbee5a",
-    "prompts/master.md": "236487385065e977a82edb60311906224f11630d4fdfb5eada3de1ef504c8853",
-    "methodology.md": "678cdbaf4b2ffc1844dbb072b8762a210d69ba10758c3514c008cdd5c0b60b53",
-    "templates/decision-record.md": "a6e462c51347013196a505b7150224d47202d25b817450a92fcf23d9b140aad5",
+    "prompts/website.md": "1612d2865e3a5188649b556d17c815045b51b7058325af2bc74b92eb0011f010",
+    "prompts/master.md": "c97ef44d463e6b4d884f9aa817b42552e6889391ef571f60d3d4778c2fc0ba7e",
+    "methodology.md": "9c13b0825fa5b67555eb37b98809794c677ff4c94a93d5b46b2b8b2b6cdaa73e",
+    "templates/decision-record.md": "c0f36d830a418399ca51c2bc2f5ed881a946d4efdedd8da110e9897a43775c4f",
     "RELEASE.md": "2cc58d00fdf714e40016c7f072957de71bd98a1b290334ace2cbedcecfec2540",
     "handbook/commercial.md": "2ccd447b9c15dc0e034fd48baa3f8b4a8939251b41f0b87ae8007ac76f7691cf",
     "handbook/operations.md": "318c21eccc5b1e642506ab8ce2e11db3ad8e44dcd735dae4c98c134bffaebe44",
