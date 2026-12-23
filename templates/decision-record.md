@@ -105,3 +105,13 @@ Reverse a receipt twice, once with a second qualifying settlement and once witho
 | | | | | | | | |
 
 Record the weakest printed size, actual fonts, unresolved exceptions and release status. Keep this sheet private.
+
+## Decision check
+
+Before reporting retention, require independent later-period counts and receipts from an external control record for the same scope and complete window. Compare both unique paying accounts and net settled receipts, including entrants, with those controls. A total computed from the detail being tested cannot validate its completeness. Reject blank, placeholder or punctuation-only identifiers, duplicate matches, reused payment IDs and ambiguous account mappings. Repeated legitimate payments for one account are distinct events. Count the account once after reversals. Missing, invalid or conflicting controls, unequal windows or an empty starting cohort leave retention unknown. An independently confirmed empty later window can support zero. Apply the same rule to every answer and chart. Include a rehearsal, evidence matrix, risks and dated remediation plan. A title alone grants no authority.
+
+Question | evidence | risk | base cohort | later accounts and receipts | independent controls and source | exceptions | answer | owner | deadline | acceptance evidence
+
+Compare the expected source count with loaded and processed rows. State all row or event limits. Expand formulas, checks, charts and print ranges for the full dataset or withhold the affected result. Never truncate silently. For each shared figure record source locator, entity, period, currency, unit, claim, output, variance and explanation. Preserve both values when sources disagree. Show what changes the decision.
+
+Expected rows | loaded | processed | limits and exceptions | affected result | review owner and date

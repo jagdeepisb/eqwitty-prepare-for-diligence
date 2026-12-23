@@ -10,7 +10,7 @@
 
 Turn the claims in your pitch into answers you can defend in a meeting. Use the method to reconstruct a number, rehearse a hard follow-up, or decide which claim to hold until you have better evidence.
 
-**[Website prompt](prompts/website.md)** · Copy this version for the guided workflow. It checks the source revision, requests editable outputs and records any access or delivery limits. Use the standalone prompt if you prefer to work offline.
+Copy the [full prompt](prompts/website.md) into a private assistant and add your decision and available records. You can leave the version out. The assistant checks the latest published stable edition by default. If access or verification fails, it can still complete the supported work from the prompt and should explain the limits.
 
 [Copy the master prompt](prompts/master.md) · [Read the founder guide](methodology.md) · [Open the editable workpaper](templates/decision-record.md)
 
@@ -27,7 +27,7 @@ Prepare me for diligence on [decision].
 Use my records for private rehearsal.
 Use the GitHub repository
 jagdeepisb/eqwitty-prepare-for-diligence.
-Resolve a release or authorized commit.
+Check the latest stable release unless I specify a revision. Verify its full commit and required files. If unavailable, disclose the gap and ask for the full offline prompt.
 Follow prompts/master.md at that SHA.
 List unavailable paths. Give me answers,
 open questions and actions due.
@@ -61,3 +61,9 @@ Original methodology, educational content, prompts and instructional templates u
 See the [licensing guide](LICENSE.md) for attribution and mixed files, and [notices](NOTICE.md) for credits and third-party rights.
 
 **eqwitty.** · [tryeqwitty.com](https://tryeqwitty.com)
+
+## Independent retention controls
+
+Two accounts paid in the base window. One returned and one new account joined. If an independent record confirms both later accounts and their net receipts, retention is one of two. With missing receipt controls it stays unknown.
+
+Use this fictional check before relying on the editable [decision record](templates/decision-record.md). The [automated example](tests/test_decision_check.py) shows the inputs and expected result.
